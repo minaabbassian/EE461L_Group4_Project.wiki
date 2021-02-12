@@ -14,25 +14,25 @@ There are three sections in our project: the User Management Section, the Resour
 
 _User Management_
 
-A Sign in Area where users can sign in by providing their userid and password. If a user clicks on New User, display a pop-up that allows them to enter a new userid and password.
-An area where users can create a new project, by providing project name, description, and projectID.
-An area where users can choose to login to existing projects.
-A database where you can save user information and project information.
-An API to access information stored in the database.
-Security features to encrypt the userid and password.
+1. A Sign in Area where users can sign in by providing their userid and password. If a user clicks on New User, display a pop-up that allows them to enter a new userid and password.
+1. An area where users can create a new project, by providing project name, description, and projectID.
+1. An area where users can choose to login to existing projects.
+1. A database where you can save user information and project information.
+1. An API to access information stored in the database.
+1. Security features to encrypt the userid and password.
 
 _Resource Management_
 
-A display area which shows the capacity of the HWSets.
-A display area which shows the availability of the HWSets.
-A database where the HW information can be stored and can be retrieved from.
-A display area which shows how many units of the HWSets a user wants to checkout and later checkin.
+1. A display area which shows the capacity of the HWSets.
+1. A display area which shows the availability of the HWSets.
+1. A database where the HW information can be stored and can be retrieved from.
+1. A display area which shows how many units of the HWSets a user wants to checkout and later checkin.
 
 
 _Data Access_
 
-A display area (text) which shows a bulleted list of datasets available on the public dataset. 
-An option to download the datasets as a zip file.
+1. A display area (text) which shows a bulleted list of datasets available on the public dataset. 
+1. An option to download the datasets as a zip file.
 
 ### **Tools and Approaches:**
 Below is a description of our preliminary choice of tools. However, through our learnings and continued research it is subject to change if we find another tool that would prove more valuable.
@@ -74,28 +74,28 @@ Our team’s two primary modes of project management are Google documents and ou
 ### **Project Schedule:**
 The project schedule below will include the work items and deadlines to complete those work items before Phase 2 is due. Once the team begins working on Phase 2, a project schedule for Phase 3 will be added to the wiki.  
 
-_Phase 2 (Due 03/22/2021): _
+_Phase 2 (Due 03/22/2021):_
 
 _Work items to be completed by 03/03/2021:_
 
-API Created and Hardware resources stored in Database
-Establish DataBase through MongoDB
-Create API
-Secure Connection between Python Flask and Database
-Create and store hardware resources
-User Information collected and stored in database
-Create UI through React
-Make it pretty
-Collect User login  information and store in database
-Collect user project information and store/retrieve from database
+1. API Created and Hardware resources stored in Database
+1. Establish DataBase through MongoDB
+1. Create API
+1. Secure Connection between Python Flask and Database
+1. Create and store hardware resources
+1. User Information collected and stored in database
+1. Create UI through React
+1. Make it pretty
+1. Collect User login  information and store in database
+1. Collect user project information and store/retrieve from database
 
 _Work items to be completed by 03/22/2021:_
 
 1. Application hosted on Google Cloud by a URL
-> Establish the web application through Google Cloud
-> Ensure web application is accessible through a URL
+1. Establish the web application through Google Cloud
+1. Ensure web application is accessible through a URL
 1. Application can retrieve data from datasets and visualize waveforms
-> Choose 10 datasets
-> Application can retrieve the data from the datasets
-> Potentially show data waveforms
-> Create downloadable datasets
+1. Choose 10 datasets
+1. Application can retrieve the data from the datasets
+1. Potentially show data waveforms
+1. Create downloadable datasets
