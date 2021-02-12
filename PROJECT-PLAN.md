@@ -1,9 +1,13 @@
 ### Group Number: 4
 
 ### **Team Members:**
+
 Mina Abbassian
+
 Sarah Orsak
+
 James Janecka
+
 Rishi Sharma
 
 ### **Project Summary:**
@@ -79,23 +83,23 @@ _Phase 2 (Due 03/22/2021):_
 _Work items to be completed by 03/03/2021:_
 
 1. API Created and Hardware resources stored in Database
-1. Establish DataBase through MongoDB
-1. Create API
-1. Secure Connection between Python Flask and Database
-1. Create and store hardware resources
+    1. Establish Database through MongoDB
+    1. Create API
+    1. Secure Connection between Python Flask and Database
+    1. Create and store hardware resources
 1. User Information collected and stored in database
-1. Create UI through React
-1. Make it pretty
-1. Collect User login  information and store in database
-1. Collect user project information and store/retrieve from database
+    1. Create UI through React
+    1. Make it pretty
+    1. Collect User login  information and store in database
+    1. Collect user project information and store/retrieve from database
 
 _Work items to be completed by 03/22/2021:_
 
 1. Application hosted on Google Cloud by a URL
-1. Establish the web application through Google Cloud
-1. Ensure web application is accessible through a URL
+    1. Establish the web application through Google Cloud
+    1. Ensure web application is accessible through a URL
 1. Application can retrieve data from datasets and visualize waveforms
-1. Choose 10 datasets
-1. Application can retrieve the data from the datasets
-1. Potentially show data waveforms
-1. Create downloadable datasets
+    1. Choose 10 datasets
+    1. Application can retrieve the data from the datasets
+    1. Potentially show data waveforms
+    1. Create downloadable datasets
