@@ -43,7 +43,7 @@ Below is a description of our preliminary choice of tools. However, through our 
  
 _The Front End_
 
-We have decided to use HTML or ReactJS for Frontend development. We are still continuing research into which would be best for us. React components simplify testing greatly and utilizes encapsulation. React is a UI library that lets you create custom components, and it also is JavaScript which our group members have experience with. 
+We have decided to use HTML ~~or ReactJS~~ for Frontend development. ~~We are still continuing research into which would be best for us. React components simplify testing greatly and utilizes encapsulation. React is a UI library that lets you create custom components, and it also is JavaScript which our group members have experience with.~~ We have decided to use HTML / CSS as to reduce complexity of the PoC application. 
  
 _The Back End_
 
