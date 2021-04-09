@@ -55,7 +55,7 @@ The database we plan to use is MongoDB. We decided on this because we plan to go
  
 _Hosting_
 
-For hosting our web application, we plan on using Google Cloud. This was recommended by the professor and TAs and offers a free academic/student subscription option.
+For hosting our web application, we plan on using ~~Google Cloud~~ Heroku. This was recommended by the professor and TAs and offers a free academic/student subscription option. The team gained experience with Heroku in the lab, and decided to use this over Google Cloud.
 
 ### **Github Usage:**
 We will be using Github as a way to track our progress throughout the project as well as to work simultaneously on the code. We have created preliminary user stories on our project board and will add new ones and update existing stories as necessary. As we make progress we will continuously update the Github Wiki.
@@ -78,9 +78,9 @@ Our team’s two primary modes of project management are Google documents and ou
 ### **Project Schedule:**
 The project schedule below will include the work items and deadlines to complete those work items before Phase 2 is due. Once the team begins working on Phase 2, a project schedule for Phase 3 will be added to the wiki.  
 
-_Phase 2 (Due 03/22/2021):_
+_Phase 2 ~~(Due 03/22/2021)~~ (Due 04/09/2021):_
 
-_Work items to be completed by 03/03/2021:_
+_Work items to be completed by ~~03/03/2021~~:_
 
 1. API Created and Hardware resources stored in Database
     1. Establish Database through MongoDB
@@ -93,10 +93,10 @@ _Work items to be completed by 03/03/2021:_
     1. Collect User login  information and store in database
     1. Collect user project information and store/retrieve from database
 
-_Work items to be completed by 03/22/2021:_
+_Work items to be completed by ~~03/22/2021~~ 04/09/2021:_
 
-1. Application hosted on Google Cloud by a URL
-    1. Establish the web application through Google Cloud
+1. Application hosted on ~~Google Cloud~~ Heroku by a URL
+    1. Establish the web application through ~~Google Cloud~~ Heroku
     1. Ensure web application is accessible through a URL
 1. Application can retrieve data from datasets and visualize waveforms
     1. Choose 10 datasets
